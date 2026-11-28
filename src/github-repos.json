@@ -1,5 +1,28 @@
 [
   {
+    "name": "juno-burst-timing",
+    "description": "Python replay of two Juno peaks during GRB 221009A. Compare timing at Mars and Jupiter, check other dates, and inspect the spacecraft data offline.",
+    "html_url": "https://github.com/Visual-Studio-Coder/juno-burst-timing",
+    "homepage": null,
+    "language": "Python",
+    "topics": [
+      "astronomy",
+      "gamma-ray-burst",
+      "juno",
+      "jupiter",
+      "maven-spacecraft",
+      "python",
+      "reproducible-research",
+      "spacecraft-data"
+    ],
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "fork": false,
+    "archived": false,
+    "updated_at": "2026-11-28T06:58:04Z",
+    "pushed_at": "2026-11-28T05:42:50Z"
+  },
+  {
     "name": "Visual-Studio-Coder.github.io",
     "description": "Personal portfolio built with React and Vite. It shows open-source projects and daily GitHub statistics.",
     "html_url": "https://github.com/Visual-Studio-Coder/Visual-Studio-Coder.github.io",
@@ -20,7 +43,7 @@
     "fork": false,
     "archived": false,
     "updated_at": "2026-11-11T18:13:42Z",
-    "pushed_at": "2026-11-26T19:05:21Z"
+    "pushed_at": "2026-11-27T19:01:43Z"
   },
   {
     "name": "control-panel-for-twitter",
