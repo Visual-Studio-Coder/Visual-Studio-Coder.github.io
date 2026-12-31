@@ -1,5 +1,26 @@
 [
   {
+    "name": "QR-Share-Pro",
+    "description": "QR Share Pro, developed by Vaibhav Satishkumar, is a free, open-source, privacy focused way to scan, share, and make QR codes.",
+    "html_url": "https://github.com/Visual-Studio-Coder/QR-Share-Pro",
+    "homepage": "https://apps.apple.com/app/apple-store/id6479589995?pt=123771738&ct=github&mt=8",
+    "language": "Swift",
+    "topics": [
+      "privacy-protection",
+      "private",
+      "qrcode",
+      "scanqrcode",
+      "tracker-removal",
+      "unshorten"
+    ],
+    "stargazers_count": 41,
+    "forks_count": 3,
+    "fork": false,
+    "archived": false,
+    "updated_at": "2026-12-30T22:21:02Z",
+    "pushed_at": "2026-07-30T02:55:39Z"
+  },
+  {
     "name": "Recap",
     "description": "Recap, an iOS and Android app developed by Vaibhav Satishkumar, enables students to generate personalized quizzes from diverse content types, including PDFs, YouTube videos, web links, and images.",
     "html_url": "https://github.com/Visual-Studio-Coder/Recap",
@@ -75,7 +96,7 @@
     "fork": false,
     "archived": false,
     "updated_at": "2026-11-11T18:13:42Z",
-    "pushed_at": "2026-12-29T17:21:00Z"
+    "pushed_at": "2026-12-30T20:19:32Z"
   },
   {
     "name": "control-panel-for-twitter",
@@ -280,27 +301,6 @@
     "archived": false,
     "updated_at": "2026-08-10T02:02:16Z",
     "pushed_at": "2026-08-23T06:52:14Z"
-  },
-  {
-    "name": "QR-Share-Pro",
-    "description": "QR Share Pro, developed by Vaibhav Satishkumar, is a free, open-source, privacy focused way to scan, share, and make QR codes.",
-    "html_url": "https://github.com/Visual-Studio-Coder/QR-Share-Pro",
-    "homepage": "https://apps.apple.com/app/apple-store/id6479589995?pt=123771738&ct=github&mt=8",
-    "language": "Swift",
-    "topics": [
-      "privacy-protection",
-      "private",
-      "qrcode",
-      "scanqrcode",
-      "tracker-removal",
-      "unshorten"
-    ],
-    "stargazers_count": 42,
-    "forks_count": 3,
-    "fork": false,
-    "archived": false,
-    "updated_at": "2026-08-03T15:03:30Z",
-    "pushed_at": "2026-07-30T02:55:39Z"
   },
   {
     "name": "youtube-titlegen",
